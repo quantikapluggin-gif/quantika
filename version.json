@@ -1,9 +1,14 @@
 {
-  "version": "1.10.5",
-  "installerUrl": "https://quantikaviewer.com/descargar/Quantika-Setup-v1.10.5.exe",
-  "notes": "Asignación de cuentas más simple: elige las cuentas guardadas por código y nombre desde el recurso inline o desde la base de recursos. Conserva las asignaciones al cancelar, actualizar la lista y deshacer. Incluye las mejoras MCP y del instalador de la versión anterior.",
+  "version": "1.10.10",
+  "installerUrl": "https://quantikaviewer.com/descargar/Quantika-Setup-v1.10.10.exe",
+  "notes": "Mejoras en los vínculos con Revit, el avance por elementos y los Estados de Pago. Exportación de presupuesto a Excel por materiales, mano de obra, equipos y subcontratos, combinables y desglosables por columnas. Correcciones de cronograma y del conector MCP. Publicada con validaciones pendientes: falta repetir la suite completa y completar verificaciones finales de avance y Estados de Pago en Revit.",
   "mandatory": false,
   "historial": [
+    {
+      "version": "1.10.10",
+      "fecha": "2026-10-13",
+      "notas": "Mejoras en los vínculos con Revit, el avance por elementos y los Estados de Pago. Exportación de presupuesto a Excel por materiales, mano de obra, equipos y subcontratos, combinables y desglosables por columnas. Correcciones de cronograma y del conector MCP. Publicada con validaciones pendientes: falta repetir la suite completa y completar verificaciones finales de avance y Estados de Pago en Revit."
+    },
     {
       "version": "1.10.5",
       "fecha": "2026-09-21",
