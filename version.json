@@ -1,9 +1,14 @@
 {
-  "version": "1.10.10",
-  "installerUrl": "https://quantikaviewer.com/descargar/Quantika-Setup-v1.10.10.exe",
-  "notes": "Mejoras en los vínculos con Revit, el avance por elementos y los Estados de Pago. Exportación de presupuesto a Excel por materiales, mano de obra, equipos y subcontratos, combinables y desglosables por columnas. Correcciones de cronograma y del conector MCP. Publicada con validaciones pendientes: falta repetir la suite completa y completar verificaciones finales de avance y Estados de Pago en Revit.",
+  "version": "1.10.11",
+  "installerUrl": "https://quantikaviewer.com/descargar/Quantika-Setup-v1.10.11.exe",
+  "notes": "Cantidad de capítulo: un capítulo puede valer ×N, quedar No incluido o Incluido sin costo, y se refleja en totales, Excel, PDF, enlace interactivo, Estados de Pago, cronograma y versión base. Subgrupos en el cronograma con elementos del modelo. La IA por MCP ahora mueve partidas y capítulos con vista antes y después y un solo Ctrl+Z, ve el vínculo de cada partida con el modelo y retira sus propias propuestas con tu aprobación. Correcciones: las filas de tablas de materiales capturan sus elementos, un recurso sin precio hereda el del presupuesto y las propuestas que quedaban sin poder descartarse al reabrir ya se descartan.",
   "mandatory": false,
   "historial": [
+    {
+      "version": "1.10.11",
+      "fecha": "2026-12-02",
+      "notas": "Cantidad de capítulo: un capítulo puede valer ×N, quedar No incluido o Incluido sin costo, y se refleja en totales, Excel, PDF, enlace interactivo, Estados de Pago, cronograma y versión base. Subgrupos en el cronograma con elementos del modelo. La IA por MCP ahora mueve partidas y capítulos con vista antes y después y un solo Ctrl+Z, ve el vínculo de cada partida con el modelo y retira sus propias propuestas con tu aprobación. Correcciones: las filas de tablas de materiales capturan sus elementos, un recurso sin precio hereda el del presupuesto y las propuestas que quedaban sin poder descartarse al reabrir ya se descartan."
+    },
     {
       "version": "1.10.10",
       "fecha": "2026-10-13",
